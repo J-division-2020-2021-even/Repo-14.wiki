@@ -1,1 +1,0 @@
-![wallpaper](https://user-images.githubusercontent.com/83585005/122351789-1c1cd000-cf6c-11eb-9358-c6b162938dfa.jpg)
